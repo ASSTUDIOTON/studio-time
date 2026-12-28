@@ -1,0 +1,20 @@
+{
+  "verzija": "1.9.0",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.9.0/STUDIO-TIME-1.9.0.zip",
+  "novo": {
+    "sr": [
+      "Od ove verzije se plugin i aplikacija ažuriraju na jedan klik",
+      "Ovu verziju još jednom instaliraj ručno"
+    ],
+    "en": [
+      "From this version on, the plugin and the app update in one click",
+      "Install this version yourself one last time"
+    ]
+  },
+  "paket": {
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.9.0/STUDIO-TIME-1.9.0-azuriranje.tar.xz",
+    "velicina": 13054632,
+    "sha256": "e64583eb52a0b54699c35e763f6d64b5c287853b35ea55e6f1b6c3dc41942979",
+    "potpis": "905aef7fef4ed7c53e08b930b271cbc137048c0eb4b39495306658212f8bb6a3102393582c155c724b979377696c45a15e1dabf7aaa443d8a3a2f44221811b79"
+  }
+}
