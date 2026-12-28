@@ -1,20 +1,22 @@
 {
-  "verzija": "1.9.0",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.9.0/STUDIO-TIME-1.9.0.zip",
+  "verzija": "1.10.0",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.0/STUDIO-TIME-1.10.0.zip",
   "novo": {
     "sr": [
-      "Od ove verzije se plugin i aplikacija ažuriraju na jedan klik",
-      "Ovu verziju još jednom instaliraj ručno"
+      "Obračun za klijenta u PDF-u, sa tvojim logom ako ga dodaš",
+      "Dogovoreni sati: vidi se koliko je ostalo",
+      "Vrsta posla za svaku sesiju, i dizajn zvuka i foley"
     ],
     "en": [
-      "From this version on, the plugin and the app update in one click",
-      "Install this version yourself one last time"
+      "PDF report for your client, with your own logo if you add it",
+      "Agreed hours: see how much time is left",
+      "Type of work for each session, including sound design and foley"
     ]
   },
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.9.0/STUDIO-TIME-1.9.0-azuriranje.tar.xz",
-    "velicina": 13054632,
-    "sha256": "e64583eb52a0b54699c35e763f6d64b5c287853b35ea55e6f1b6c3dc41942979",
-    "potpis": "905aef7fef4ed7c53e08b930b271cbc137048c0eb4b39495306658212f8bb6a3102393582c155c724b979377696c45a15e1dabf7aaa443d8a3a2f44221811b79"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.0/STUDIO-TIME-1.10.0-azuriranje.tar.xz",
+    "velicina": 13214052,
+    "sha256": "2208fbfa9cf4587026a14bb7e49f2b993d06631e19a9d798bb692491c9bd67f4",
+    "potpis": "76e34809e3518b8b812128b385f0667997d6c5ecd3f90033f68c9216d9792cbeadcfeb34ff351ecce26026770813354d78f74f4b5dcf086d1944acdd4f00ce3b"
   }
 }
