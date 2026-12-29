@@ -1,18 +1,18 @@
 {
-  "verzija": "1.10.3",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.3/STUDIO-TIME-1.10.3.zip",
+  "verzija": "1.10.4",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.4/STUDIO-TIME-1.10.4.zip",
   "novo": {
     "sr": [
-      "Desni klik na talase ili metar odmah menja izgled"
+      "PayPal dugme u „O pluginu“, za podršku razvoju"
     ],
     "en": [
-      "Right-click the waves or meter to switch to the next look"
+      "A PayPal button in About, to support development"
     ]
   },
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.3/STUDIO-TIME-1.10.3-azuriranje.tar.xz",
-    "velicina": 13848740,
-    "sha256": "805f0fb14370ca6b493a0c5fb56722581ff4502e68e536d083bea9ab9fc09826",
-    "potpis": "20ebeee3f109ee85b9f02fe23b10ed17498f6ebb913bedad68e507d5e34f36dbd60f91c771f4ac4110d27ae4cfb6de62d771cd13df6e46fb373e924bd6bfd047"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.4/STUDIO-TIME-1.10.4-azuriranje.tar.xz",
+    "velicina": 13867900,
+    "sha256": "540d99ca6470d4c717af62d480190ba7838a140303f0b04d1d2cf136742315f9",
+    "potpis": "ca418471fb5ce8d270a68f0445f6f4f24cf39fb672ffd3502ed7845d0647332b815a3b8989f9de99ee9f7527b798d5bfb5c9e50108f18dd7ef6a4cf8102376c4"
   }
 }
