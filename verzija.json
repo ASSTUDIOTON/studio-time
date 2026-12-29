@@ -1,22 +1,20 @@
 {
-  "verzija": "1.10.1",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.1/STUDIO-TIME-1.10.1.zip",
+  "verzija": "1.10.2",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.2/STUDIO-TIME-1.10.2.zip",
   "novo": {
     "sr": [
-      "Registracija fajlom: dvaput klikni na fajl iz mejla",
-      "Predah: kratak, tih zvuk uz poruku (može da se isključi)",
-      "Ko je već registrovan ne radi ništa"
+      "Izgled talasa i metra bira se desnim klikom na njih",
+      "Registracioni fajl ima svoju ikonu"
     ],
     "en": [
-      "Register with a file: just double-click the file from the email",
-      "Break reminder: a short, quiet sound (can be turned off)",
-      "If you are already registered, nothing changes"
+      "Right-click the waves or meter to choose the look",
+      "The registration file has its own icon"
     ]
   },
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.1/STUDIO-TIME-1.10.1-azuriranje.tar.xz",
-    "velicina": 13356216,
-    "sha256": "53abc3ce8621d602c6171b822e56a57fb294e3fad1e4fcd232f627b860b0604d",
-    "potpis": "cd31b4db7063c2001e367d8f854e0b4fa831b1f6dd472ef4c488b079cf90d079051192146cbaf1db098dbfb1f7a411d99d628f47ec001a2ac82246decaa3a686"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.2/STUDIO-TIME-1.10.2-azuriranje.tar.xz",
+    "velicina": 13844248,
+    "sha256": "3010c0bc2a298d0fa9a833a0982eecda4b0e2cbd03bdfca124f7790458aa5def",
+    "potpis": "825955436eee2e57630064b255074376eb920eb7f3cc82b83648f193d74e1291ddd0582837f5f329ecf576d877cd5dbdc5d0bc9d6933cd8145c218383a50ce44"
   }
 }
