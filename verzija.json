@@ -1,15 +1,26 @@
 {
-  "verzija": "1.10.5",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.5/STUDIO-TIME-1.10.5.zip",
+  "verzija": "1.10.6",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.6/STUDIO-TIME-1.10.6.zip",
   "novo": {
     "sr": [
-      "Kad preskočiš neku verziju, ovde vidiš i njene izmene"
+      "Mali program za Predah sada se zove TIME Break"
     ],
     "en": [
-      "If you skip a version, you also see its changes here"
+      "The small break reminder program is now called TIME Break"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.10.5",
+      "novo": {
+        "sr": [
+          "Kad preskočiš neku verziju, ovde vidiš i njene izmene"
+        ],
+        "en": [
+          "If you skip a version, you also see its changes here"
+        ]
+      }
+    },
     {
       "verzija": "1.10.4",
       "novo": {
@@ -23,9 +34,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.5/STUDIO-TIME-1.10.5-azuriranje.tar.xz",
-    "velicina": 13885624,
-    "sha256": "b029cdff88b9a87b74957363987bc0b80c0019992424436698679f4075a1c7e7",
-    "potpis": "7ba50ec4a79f0107566139fecd0a0ac1df8086b49ea6fdbf166975049e25bd945837ab7e746be6d90375d9ddd04af5457c856504d5f77c625956635ed1997f53"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.6/STUDIO-TIME-1.10.6-azuriranje.tar.xz",
+    "velicina": 13889316,
+    "sha256": "5e70dff99e8ef0d6fd65a792bc0adbaac42116559781f547f7a5c2fde2396acd",
+    "potpis": "26dc7105170a0c791a0ad894d0aaba70d86d7961ec80f1d321852d8be71fd888dc8e9a22410dd948699a2e3ad46390aecf37a6e4406f23d07f219d65bfc6a6a5"
   }
 }
