@@ -1,15 +1,32 @@
 {
-  "verzija": "1.10.6",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.6/STUDIO-TIME-1.10.6.zip",
+  "verzija": "1.11.0",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.0/STUDIO-TIME-1.11.0.zip",
   "novo": {
     "sr": [
-      "Mali program za Predah sada se zove TIME Break"
+      "LUFS, RMS i True Peak iznad dugmeta Zaustavi (samo plugin)",
+      "Sva Podešavanja na jednom mestu, gore desno",
+      "Nov, mirniji izgled prozora i menija",
+      "Predah na 45 min i Mixdown vreme su uključeni na početku, gase se u Podešavanjima"
     ],
     "en": [
-      "The small break reminder program is now called TIME Break"
+      "LUFS, RMS and True Peak above the Stop button (plugin only)",
+      "All Settings in one place, at the top right",
+      "A new, calmer look for windows and menus",
+      "Break reminder (45 min) and Mixdown time start switched on, turn them off in Settings"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.10.6",
+      "novo": {
+        "sr": [
+          "Mali program za Predah sada se zove TIME Break"
+        ],
+        "en": [
+          "The small break reminder program is now called TIME Break"
+        ]
+      }
+    },
     {
       "verzija": "1.10.5",
       "novo": {
@@ -34,9 +51,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.6/STUDIO-TIME-1.10.6-azuriranje.tar.xz",
-    "velicina": 13889316,
-    "sha256": "5e70dff99e8ef0d6fd65a792bc0adbaac42116559781f547f7a5c2fde2396acd",
-    "potpis": "26dc7105170a0c791a0ad894d0aaba70d86d7961ec80f1d321852d8be71fd888dc8e9a22410dd948699a2e3ad46390aecf37a6e4406f23d07f219d65bfc6a6a5"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.0/STUDIO-TIME-1.11.0-azuriranje.tar.xz",
+    "velicina": 13999712,
+    "sha256": "90630c7a842bc63a893ff246c51618ce24d576b85436d4ea35a1174342124413",
+    "potpis": "a196a2f2073ccc2b256c6979975b738328f08e833960093fc7e9d791102b1969c15f2e5377b2bb486ee53d36a33d31036d3a4c173b2386d5c8ed810358bbcda1"
   }
 }
