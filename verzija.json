@@ -1,18 +1,31 @@
 {
-  "verzija": "1.10.4",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.4/STUDIO-TIME-1.10.4.zip",
+  "verzija": "1.10.5",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.5/STUDIO-TIME-1.10.5.zip",
   "novo": {
     "sr": [
-      "PayPal dugme u „O pluginu“, za podršku razvoju"
+      "Kad preskočiš neku verziju, ovde vidiš i njene izmene"
     ],
     "en": [
-      "A PayPal button in About, to support development"
+      "If you skip a version, you also see its changes here"
     ]
   },
+  "ranije": [
+    {
+      "verzija": "1.10.4",
+      "novo": {
+        "sr": [
+          "PayPal dugme u „O pluginu“, za podršku razvoju"
+        ],
+        "en": [
+          "A PayPal button in About, to support development"
+        ]
+      }
+    }
+  ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.4/STUDIO-TIME-1.10.4-azuriranje.tar.xz",
-    "velicina": 13867900,
-    "sha256": "540d99ca6470d4c717af62d480190ba7838a140303f0b04d1d2cf136742315f9",
-    "potpis": "ca418471fb5ce8d270a68f0445f6f4f24cf39fb672ffd3502ed7845d0647332b815a3b8989f9de99ee9f7527b798d5bfb5c9e50108f18dd7ef6a4cf8102376c4"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.5/STUDIO-TIME-1.10.5-azuriranje.tar.xz",
+    "velicina": 13885624,
+    "sha256": "b029cdff88b9a87b74957363987bc0b80c0019992424436698679f4075a1c7e7",
+    "potpis": "7ba50ec4a79f0107566139fecd0a0ac1df8086b49ea6fdbf166975049e25bd945837ab7e746be6d90375d9ddd04af5457c856504d5f77c625956635ed1997f53"
   }
 }
