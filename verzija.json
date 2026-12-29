@@ -1,21 +1,32 @@
 {
-  "verzija": "1.11.0",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.0/STUDIO-TIME-1.11.0.zip",
+  "verzija": "1.11.1",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.1/STUDIO-TIME-1.11.1.zip",
   "novo": {
     "sr": [
-      "LUFS, RMS i True Peak iznad dugmeta Zaustavi (samo plugin)",
-      "Sva Podešavanja na jednom mestu, gore desno",
-      "Nov, mirniji izgled prozora i menija",
-      "Predah na 45 min i Mixdown vreme su uključeni na početku, gase se u Podešavanjima"
+      "Tri plave teme, od tamnije do svetlije, u Podešavanjima"
     ],
     "en": [
-      "LUFS, RMS and True Peak above the Stop button (plugin only)",
-      "All Settings in one place, at the top right",
-      "A new, calmer look for windows and menus",
-      "Break reminder (45 min) and Mixdown time start switched on, turn them off in Settings"
+      "Three blue themes, from darker to lighter, in Settings"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.11.0",
+      "novo": {
+        "sr": [
+          "LUFS, RMS i True Peak iznad dugmeta Zaustavi (samo plugin)",
+          "Sva Podešavanja na jednom mestu, gore desno",
+          "Nov, mirniji izgled prozora i menija",
+          "Predah na 45 min i Mixdown vreme su uključeni na početku, gase se u Podešavanjima"
+        ],
+        "en": [
+          "LUFS, RMS and True Peak above the Stop button (plugin only)",
+          "All Settings in one place, at the top right",
+          "A new, calmer look for windows and menus",
+          "Break reminder (45 min) and Mixdown time start switched on, turn them off in Settings"
+        ]
+      }
+    },
     {
       "verzija": "1.10.6",
       "novo": {
@@ -51,9 +62,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.0/STUDIO-TIME-1.11.0-azuriranje.tar.xz",
-    "velicina": 13999712,
-    "sha256": "90630c7a842bc63a893ff246c51618ce24d576b85436d4ea35a1174342124413",
-    "potpis": "a196a2f2073ccc2b256c6979975b738328f08e833960093fc7e9d791102b1969c15f2e5377b2bb486ee53d36a33d31036d3a4c173b2386d5c8ed810358bbcda1"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.1/STUDIO-TIME-1.11.1-azuriranje.tar.xz",
+    "velicina": 14001932,
+    "sha256": "2681ad83c51d0e2618198ea6a3f2a67f2a7bf6f8b5d4d5b7ad5a6897966b2153",
+    "potpis": "a3c13870de21bf2d7b282d7e2d7e181973e18fad47ac770e957fdb174150ebdfb969795a5aae3ab9b78bdbfc54c1542a56a4ed4d26ee5cf1d50be55dc530f577"
   }
 }
