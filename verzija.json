@@ -1,20 +1,18 @@
 {
-  "verzija": "1.10.2",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.2/STUDIO-TIME-1.10.2.zip",
+  "verzija": "1.10.3",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.3/STUDIO-TIME-1.10.3.zip",
   "novo": {
     "sr": [
-      "Izgled talasa i metra bira se desnim klikom na njih",
-      "Registracioni fajl ima svoju ikonu"
+      "Desni klik na talase ili metar odmah menja izgled"
     ],
     "en": [
-      "Right-click the waves or meter to choose the look",
-      "The registration file has its own icon"
+      "Right-click the waves or meter to switch to the next look"
     ]
   },
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.2/STUDIO-TIME-1.10.2-azuriranje.tar.xz",
-    "velicina": 13844248,
-    "sha256": "3010c0bc2a298d0fa9a833a0982eecda4b0e2cbd03bdfca124f7790458aa5def",
-    "potpis": "825955436eee2e57630064b255074376eb920eb7f3cc82b83648f193d74e1291ddd0582837f5f329ecf576d877cd5dbdc5d0bc9d6933cd8145c218383a50ce44"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.10.3/STUDIO-TIME-1.10.3-azuriranje.tar.xz",
+    "velicina": 13848740,
+    "sha256": "805f0fb14370ca6b493a0c5fb56722581ff4502e68e536d083bea9ab9fc09826",
+    "potpis": "20ebeee3f109ee85b9f02fe23b10ed17498f6ebb913bedad68e507d5e34f36dbd60f91c771f4ac4110d27ae4cfb6de62d771cd13df6e46fb373e924bd6bfd047"
   }
 }
