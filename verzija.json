@@ -1,15 +1,26 @@
 {
-  "verzija": "1.11.1",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.1/STUDIO-TIME-1.11.1.zip",
+  "verzija": "1.11.2",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.2/STUDIO-TIME-1.11.2.zip",
   "novo": {
     "sr": [
-      "Tri plave teme, od tamnije do svetlije, u Podešavanjima"
+      "Ostale su dve plave teme: Plava 1 i svetlija Plava 2"
     ],
     "en": [
-      "Three blue themes, from darker to lighter, in Settings"
+      "There are now two blue themes: Blue 1 and the lighter Blue 2"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.11.1",
+      "novo": {
+        "sr": [
+          "Tri plave teme, od tamnije do svetlije, u Podešavanjima"
+        ],
+        "en": [
+          "Three blue themes, from darker to lighter, in Settings"
+        ]
+      }
+    },
     {
       "verzija": "1.11.0",
       "novo": {
@@ -62,9 +73,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.1/STUDIO-TIME-1.11.1-azuriranje.tar.xz",
-    "velicina": 14001932,
-    "sha256": "2681ad83c51d0e2618198ea6a3f2a67f2a7bf6f8b5d4d5b7ad5a6897966b2153",
-    "potpis": "a3c13870de21bf2d7b282d7e2d7e181973e18fad47ac770e957fdb174150ebdfb969795a5aae3ab9b78bdbfc54c1542a56a4ed4d26ee5cf1d50be55dc530f577"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.2/STUDIO-TIME-1.11.2-azuriranje.tar.xz",
+    "velicina": 13995272,
+    "sha256": "f60354b92716e1cf01bd1a524485e18f1704db7794ae261b61f45d8120dd47b7",
+    "potpis": "a959c221e8f16135e86321f2d2ecf427154113b2849c25897e9d790c3321c032553a34262d28ca72a904b8c2c49d8073c1619656f1065994676c58b39338601a"
   }
 }
