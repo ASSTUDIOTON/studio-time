@@ -1,17 +1,28 @@
 {
-  "verzija": "1.11.3",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.3/STUDIO-TIME-1.11.3.zip",
+  "verzija": "1.11.4",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.4/STUDIO-TIME-1.11.4.zip",
   "novo": {
     "sr": [
-      "Nova tema Siva, sada i početna, umesto Svetle",
-      "Mikser: nov, sada i početni izgled metra dok ide zvuk (samo plugin)"
+      "Nova siva ikona, u skladu sa temom Siva"
     ],
     "en": [
-      "A new Gray theme, now the default, replaces Light",
-      "Mixer: a new meter look during playback, now the default (plugin only)"
+      "A new gray icon to match the Gray theme"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.11.3",
+      "novo": {
+        "sr": [
+          "Nova tema Siva, sada i početna, umesto Svetle",
+          "Mikser: nov, sada i početni izgled metra dok ide zvuk (samo plugin)"
+        ],
+        "en": [
+          "A new Gray theme, now the default, replaces Light",
+          "Mixer: a new meter look during playback, now the default (plugin only)"
+        ]
+      }
+    },
     {
       "verzija": "1.11.2",
       "novo": {
@@ -86,9 +97,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.3/STUDIO-TIME-1.11.3-azuriranje.tar.xz",
-    "velicina": 14013248,
-    "sha256": "58fa39b9793180eee9f905f087d2efb9e49f749f1425c31fd733f496f1193c84",
-    "potpis": "15baa7f7a9e889c3026f25a1fc541ab24efa0111625a73583adbe0fcc4bf4cb6a1a5f47c1cc19ae3cbd07d3c175f7c5d0be0270ea011bdf83b3e352b849c1770"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.4/STUDIO-TIME-1.11.4-azuriranje.tar.xz",
+    "velicina": 14137816,
+    "sha256": "7332c82489bd444588848d33c64bab8480e6e1bf046ebb8383f80d9ae9450a19",
+    "potpis": "13128f92ed40df13b4067f64eb9f33bfcc69ea43cc676eab658e5944e3380bf661bb1f833d68c13bbbcecd468097a450e66f92f417933c4b90e9d50b42e577f2"
   }
 }
