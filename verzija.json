@@ -1,15 +1,28 @@
 {
-  "verzija": "1.12.3",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.3/STUDIO-TIME-1.12.3.zip",
+  "verzija": "1.12.4",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.4/STUDIO-TIME-1.12.4.zip",
   "novo": {
     "sr": [
-      "Klizač „Zatamnjenje slike“ u Podešavanjima: slika u zaglavlju može da bude svetlija, i bez zavese"
+      "Uspravni prikaz: uzan prozor sa velikim RMS i PEAK brojevima. Option + V ga uključuje i vraća, a prečica se menja u Podešavanjima",
+      "Druga fabrička slika u zaglavlju, bira se u Podešavanjima"
     ],
     "en": [
-      "A “Darken the picture” slider in Settings: make the header picture brighter, or remove the dark layer"
+      "Vertical view: a narrow window with large RMS and PEAK numbers. Option + V turns it on and off, and you can change the shortcut in Settings",
+      "A second default header picture, chosen in Settings"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.3",
+      "novo": {
+        "sr": [
+          "Klizač „Zatamnjenje slike“ u Podešavanjima: slika u zaglavlju može da bude svetlija, i bez zavese"
+        ],
+        "en": [
+          "A “Darken the picture” slider in Settings: make the header picture brighter, or remove the dark layer"
+        ]
+      }
+    },
     {
       "verzija": "1.12.2",
       "novo": {
@@ -152,23 +165,12 @@
           "If you skip a version, you also see its changes here"
         ]
       }
-    },
-    {
-      "verzija": "1.10.4",
-      "novo": {
-        "sr": [
-          "PayPal dugme u „O pluginu“, za podršku razvoju"
-        ],
-        "en": [
-          "A PayPal button in About, to support development"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.3/STUDIO-TIME-1.12.3-azuriranje.tar.xz",
-    "velicina": 15253232,
-    "sha256": "b944fc2708cf19f4e906012ea663a7ccee4da62e1e3863d9a1ff5513596ede21",
-    "potpis": "f8b2208797198ce58c142a1e66aaec1d4a4c108cbe33b717b29b41512bc067cdb716c4418fe45377b7895ed7b15642ae38f240183c445879f6116ce6bbbb6969"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.4/STUDIO-TIME-1.12.4-azuriranje.tar.xz",
+    "velicina": 15512064,
+    "sha256": "0c35f73d5b2eb0ffe24a1de9fc0bd734121471d4ca80cc410cc81e579affa7a4",
+    "potpis": "6605e18d13da892bfdbea82ee4d86802effac39e9d4178917ced1164da253b6d2d224ca254b6a12d3b98807249468e209350e8b3b90aae859d367ee387a319e6"
   }
 }
