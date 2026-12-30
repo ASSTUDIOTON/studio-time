@@ -1,15 +1,26 @@
 {
-  "verzija": "1.11.4",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.4/STUDIO-TIME-1.11.4.zip",
+  "verzija": "1.11.5",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.5/STUDIO-TIME-1.11.5.zip",
   "novo": {
     "sr": [
-      "Nova siva ikona, u skladu sa temom Siva"
+      "Sitne ispravke"
     ],
     "en": [
-      "A new gray icon to match the Gray theme"
+      "Minor fixes"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.11.4",
+      "novo": {
+        "sr": [
+          "Nova siva ikona, u skladu sa temom Siva"
+        ],
+        "en": [
+          "A new gray icon to match the Gray theme"
+        ]
+      }
+    },
     {
       "verzija": "1.11.3",
       "novo": {
@@ -97,9 +108,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.4/STUDIO-TIME-1.11.4-azuriranje.tar.xz",
-    "velicina": 14137816,
-    "sha256": "7332c82489bd444588848d33c64bab8480e6e1bf046ebb8383f80d9ae9450a19",
-    "potpis": "13128f92ed40df13b4067f64eb9f33bfcc69ea43cc676eab658e5944e3380bf661bb1f833d68c13bbbcecd468097a450e66f92f417933c4b90e9d50b42e577f2"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.5/STUDIO-TIME-1.11.5-azuriranje.tar.xz",
+    "velicina": 14127972,
+    "sha256": "8f1835bdaa89d18b559fc6f438c793a63339320cf2948e32fb804e73bffac50b",
+    "potpis": "07fb55e2b484f3a821c1ec1b7ac0c7cb2a91b8d2315f60ca5b0414d57a63847555582e4069b2fd6f889b577f32c9c619243b19edafb2eaa4345d6b6541ac7812"
   }
 }
