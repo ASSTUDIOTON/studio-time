@@ -1,15 +1,34 @@
 {
-  "verzija": "1.11.5",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.5/STUDIO-TIME-1.11.5.zip",
+  "verzija": "1.12.0",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.0/STUDIO-TIME-1.12.0.zip",
   "novo": {
     "sr": [
-      "Sitne ispravke"
+      "Svoja slika ili logotip u zaglavlju: Podešavanja, tab Izgled",
+      "Sat može da stoji i desno, a glasnoća levo",
+      "Ikona aplikacije u Dock-u prati temu",
+      "Podešavanja imaju dva taba: Izgled i Opšte",
+      "Plava 1 je opet početna tema; ako je tema već izabrana, ostaje ista"
     ],
     "en": [
-      "Minor fixes"
+      "Your own picture or logo in the header: Settings, Appearance tab",
+      "The clock can also sit on the right, with loudness on the left",
+      "The app icon in the Dock follows the theme",
+      "Settings now have two tabs: Appearance and General",
+      "Blue 1 is the default theme again; if you already picked a theme, it stays"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.11.5",
+      "novo": {
+        "sr": [
+          "Sitne ispravke"
+        ],
+        "en": [
+          "Minor fixes"
+        ]
+      }
+    },
     {
       "verzija": "1.11.4",
       "novo": {
@@ -108,9 +127,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.11.5/STUDIO-TIME-1.11.5-azuriranje.tar.xz",
-    "velicina": 14127972,
-    "sha256": "8f1835bdaa89d18b559fc6f438c793a63339320cf2948e32fb804e73bffac50b",
-    "potpis": "07fb55e2b484f3a821c1ec1b7ac0c7cb2a91b8d2315f60ca5b0414d57a63847555582e4069b2fd6f889b577f32c9c619243b19edafb2eaa4345d6b6541ac7812"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.0/STUDIO-TIME-1.12.0-azuriranje.tar.xz",
+    "velicina": 15180600,
+    "sha256": "3d4d7681fca788180b3cca727365837cc589d3a389b0f90dbe8e0f248547d699",
+    "potpis": "df9b31b67b79c644c085302df1b28ce540d74e1999d1c1932152875c0314753380d9ba8881acecf61e3970dadb04f1d3caefec7df3b831d8fe54abd7ad521120"
   }
 }
