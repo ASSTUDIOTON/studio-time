@@ -1,19 +1,30 @@
 {
-  "verzija": "1.12.2",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.2/STUDIO-TIME-1.12.2.zip",
+  "verzija": "1.12.3",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.3/STUDIO-TIME-1.12.3.zip",
   "novo": {
     "sr": [
-      "Prozor plugina se u Logic-u zatvara odmah, i posle exporta",
-      "„Obriši exporte“ na dnu spiska briše samo mixdown vreme, sesije ostaju",
-      "Prozor troši manje procesora dok je otvoren"
+      "Klizač „Zatamnjenje slike“ u Podešavanjima: slika u zaglavlju može da bude svetlija, i bez zavese"
     ],
     "en": [
-      "The plugin window now closes at once in Logic, even after an export",
-      "“Delete exports” at the bottom of the list deletes only the mixdown time and keeps your sessions",
-      "The window uses less CPU while it is open"
+      "A “Darken the picture” slider in Settings: make the header picture brighter, or remove the dark layer"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.2",
+      "novo": {
+        "sr": [
+          "Prozor plugina se u Logic-u zatvara odmah, i posle exporta",
+          "„Obriši exporte“ na dnu spiska briše samo mixdown vreme, sesije ostaju",
+          "Prozor troši manje procesora dok je otvoren"
+        ],
+        "en": [
+          "The plugin window now closes at once in Logic, even after an export",
+          "“Delete exports” at the bottom of the list deletes only the mixdown time and keeps your sessions",
+          "The window uses less CPU while it is open"
+        ]
+      }
+    },
     {
       "verzija": "1.12.1",
       "novo": {
@@ -155,9 +166,9 @@
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.2/STUDIO-TIME-1.12.2-azuriranje.tar.xz",
-    "velicina": 15207640,
-    "sha256": "2858e871e0f3d708562cc118c8c63a8351f4ae5ba470cd7eb3a721617d7d60d1",
-    "potpis": "f22b4061f10a1bd8b1423e268fb9ae992325bb3e6596a77ae6c53599a8c247f81e53282f4af43e3e6390a33bad8c4d38d9656cc64a79cf80a44fbc1e9efb2f9b"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.3/STUDIO-TIME-1.12.3-azuriranje.tar.xz",
+    "velicina": 15253232,
+    "sha256": "b944fc2708cf19f4e906012ea663a7ccee4da62e1e3863d9a1ff5513596ede21",
+    "potpis": "f8b2208797198ce58c142a1e66aaec1d4a4c108cbe33b717b29b41512bc067cdb716c4418fe45377b7895ed7b15642ae38f240183c445879f6116ce6bbbb6969"
   }
 }
