@@ -1,17 +1,32 @@
 {
-  "verzija": "1.12.8",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.8/STUDIO-TIME-1.12.8.zip",
+  "verzija": "1.12.9",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.9/STUDIO-TIME-1.12.9.zip",
   "novo": {
     "sr": [
-      "Vreme u menu baru (samo aplikacija): mala ikona i ukupno vreme projekta, a klik otvara meni. Uključuje se u Podešavanjima, tab Opšte",
-      "Dok je vreme u menu baru uključeno, zatvaranje prozora ne prekida merenje"
+      "Vreme u menu baru sada radi i iz plugina, bez otvorene aplikacije. Uključuje se u Podešavanjima plugina, tab Opšte",
+      "„Nova sesija“ i vreme sadašnje sesije u tom meniju",
+      "Kad su uključeni i plugin i aplikacija, ikona je jedna, a isti sat se ne broji dvaput"
     ],
     "en": [
-      "Time in the menu bar (app only): a small icon and the project total, and a click opens a menu. Turn it on in Settings, General tab",
-      "While the menu bar time is on, closing the window does not stop tracking"
+      "Time in the menu bar now works from the plugin too, without the app open. Turn it on in the plugin Settings, General tab",
+      "“New session” and the current session time in that menu",
+      "With both the plugin and the app turned on there is one icon, and the same hour is not counted twice"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.8",
+      "novo": {
+        "sr": [
+          "Vreme u menu baru (samo aplikacija): mala ikona i ukupno vreme projekta, a klik otvara meni. Uključuje se u Podešavanjima, tab Opšte",
+          "Dok je vreme u menu baru uključeno, zatvaranje prozora ne prekida merenje"
+        ],
+        "en": [
+          "Time in the menu bar (app only): a small icon and the project total, and a click opens a menu. Turn it on in Settings, General tab",
+          "While the menu bar time is on, closing the window does not stop tracking"
+        ]
+      }
+    },
     {
       "verzija": "1.12.7",
       "novo": {
@@ -156,23 +171,12 @@
           "Mixer: a new meter look during playback, now the default (plugin only)"
         ]
       }
-    },
-    {
-      "verzija": "1.11.2",
-      "novo": {
-        "sr": [
-          "Ostale su dve plave teme: Plava 1 i svetlija Plava 2"
-        ],
-        "en": [
-          "There are now two blue themes: Blue 1 and the lighter Blue 2"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.8/STUDIO-TIME-1.12.8-azuriranje.tar.xz",
-    "velicina": 15546192,
-    "sha256": "465489832c87b4859dd451b667e08cdc52e6f3308557b4d27d4718d4c9ff4f06",
-    "potpis": "f11fdcceec089a832bece9b082f67c3b82669f272270b631e40bfdf1b5771d6800806c6845019712813de81afbaf93d469c2fa7b5b8f7bfd8c782a95665498b4"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.9/STUDIO-TIME-1.12.9-azuriranje.tar.xz",
+    "velicina": 15564584,
+    "sha256": "4efa19d7fdcf2c9eec0724d363e55d55f66841f32e57ac31ae3a834a4451f53b",
+    "potpis": "35442a458d5abf8910f7283a4e59272722363407ac186217c144c751526d7ba62a7947bc823ef7eeaa1dacb79d54068dc157424a005dd0a91fd805bd86590c6d"
   }
 }
