@@ -1,17 +1,30 @@
 {
-  "verzija": "1.12.4",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.4/STUDIO-TIME-1.12.4.zip",
+  "verzija": "1.12.5",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.5/STUDIO-TIME-1.12.5.zip",
   "novo": {
     "sr": [
-      "Uspravni prikaz: uzan prozor sa velikim RMS i PEAK brojevima. Option + V ga uključuje i vraća, a prečica se menja u Podešavanjima",
-      "Druga fabrička slika u zaglavlju, bira se u Podešavanjima"
+      "Promena veličine: prozor više ne skače dok vučeš ugao",
+      "U uspravnom prikazu ugao se hvata desno od dugmeta Zaustavi, pa radi i u Logic-u"
     ],
     "en": [
-      "Vertical view: a narrow window with large RMS and PEAK numbers. Option + V turns it on and off, and you can change the shortcut in Settings",
-      "A second default header picture, chosen in Settings"
+      "Resizing: the window no longer jumps while you drag the corner",
+      "In the vertical view, drag the corner mark to the right of the Stop button, so it works in Logic too"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.4",
+      "novo": {
+        "sr": [
+          "Uspravni prikaz: uzan prozor sa velikim RMS i PEAK brojevima. Option + V ga uključuje i vraća, a prečica se menja u Podešavanjima",
+          "Druga fabrička slika u zaglavlju, bira se u Podešavanjima"
+        ],
+        "en": [
+          "Vertical view: a narrow window with large RMS and PEAK numbers. Option + V turns it on and off, and you can change the shortcut in Settings",
+          "A second default header picture, chosen in Settings"
+        ]
+      }
+    },
     {
       "verzija": "1.12.3",
       "novo": {
@@ -154,23 +167,12 @@
           "The small break reminder program is now called TIME Break"
         ]
       }
-    },
-    {
-      "verzija": "1.10.5",
-      "novo": {
-        "sr": [
-          "Kad preskočiš neku verziju, ovde vidiš i njene izmene"
-        ],
-        "en": [
-          "If you skip a version, you also see its changes here"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.4/STUDIO-TIME-1.12.4-azuriranje.tar.xz",
-    "velicina": 15512064,
-    "sha256": "0c35f73d5b2eb0ffe24a1de9fc0bd734121471d4ca80cc410cc81e579affa7a4",
-    "potpis": "6605e18d13da892bfdbea82ee4d86802effac39e9d4178917ced1164da253b6d2d224ca254b6a12d3b98807249468e209350e8b3b90aae859d367ee387a319e6"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.5/STUDIO-TIME-1.12.5-azuriranje.tar.xz",
+    "velicina": 15522316,
+    "sha256": "473379f67e1c1b99fa405f55ac3868f3b0738b00fcf0364eeca27cd299130106",
+    "potpis": "816c1387d07d9577bf60f96844638cc8ad8d45a46904f7535f8c01c80124fe0ba0b6fc94d4f926a879d062287f1a40570bc9347f333f3706650af769896999ff"
   }
 }
