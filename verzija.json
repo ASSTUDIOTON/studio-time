@@ -1,15 +1,28 @@
 {
-  "verzija": "1.12.7",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.7/STUDIO-TIME-1.12.7.zip",
+  "verzija": "1.12.8",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.8/STUDIO-TIME-1.12.8.zip",
   "novo": {
     "sr": [
-      "Isti raspored i u običnom prikazu: Short-term, Integrated i True Peak, a RMS je manji, ispod njih"
+      "Vreme u menu baru (samo aplikacija): mala ikona i ukupno vreme projekta, a klik otvara meni. Uključuje se u Podešavanjima, tab Opšte",
+      "Dok je vreme u menu baru uključeno, zatvaranje prozora ne prekida merenje"
     ],
     "en": [
-      "The same order in the normal view: Short-term, Integrated and True Peak, with a smaller RMS below"
+      "Time in the menu bar (app only): a small icon and the project total, and a click opens a menu. Turn it on in Settings, General tab",
+      "While the menu bar time is on, closing the window does not stop tracking"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.7",
+      "novo": {
+        "sr": [
+          "Isti raspored i u običnom prikazu: Short-term, Integrated i True Peak, a RMS je manji, ispod njih"
+        ],
+        "en": [
+          "The same order in the normal view: Short-term, Integrated and True Peak, with a smaller RMS below"
+        ]
+      }
+    },
     {
       "verzija": "1.12.6",
       "novo": {
@@ -154,23 +167,12 @@
           "There are now two blue themes: Blue 1 and the lighter Blue 2"
         ]
       }
-    },
-    {
-      "verzija": "1.11.1",
-      "novo": {
-        "sr": [
-          "Tri plave teme, od tamnije do svetlije, u Podešavanjima"
-        ],
-        "en": [
-          "Three blue themes, from darker to lighter, in Settings"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.7/STUDIO-TIME-1.12.7-azuriranje.tar.xz",
-    "velicina": 15548768,
-    "sha256": "c2a2ba104f8ca186c898db7028279c5824d468eda59638bcd6f2509999c90540",
-    "potpis": "93bde86c07b0a0bb1a97fe07a06677f3f658f68214b2a1c7b3ecda6bb26148c5ec65591fe6d2a776b11acc25f8c9e6f7c335b74cb8a4c338f0ed0efccd4143ad"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.8/STUDIO-TIME-1.12.8-azuriranje.tar.xz",
+    "velicina": 15546192,
+    "sha256": "465489832c87b4859dd451b667e08cdc52e6f3308557b4d27d4718d4c9ff4f06",
+    "potpis": "f11fdcceec089a832bece9b082f67c3b82669f272270b631e40bfdf1b5771d6800806c6845019712813de81afbaf93d469c2fa7b5b8f7bfd8c782a95665498b4"
   }
 }
