@@ -1,19 +1,30 @@
 {
-  "verzija": "1.12.6",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.6/STUDIO-TIME-1.12.6.zip",
+  "verzija": "1.12.7",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.7/STUDIO-TIME-1.12.7.zip",
   "novo": {
     "sr": [
-      "Uspravni prikaz sada ima tri velika broja: Short-term, Integrated i True Peak. RMS je manji, pri dnu",
-      "Mali korelator u uspravnom prikazu: ispod nule postaje narandžast, tada se deo zvuka gubi u monu",
-      "Strelice gore desno i u običnom prikazu: jednim klikom otvaraju uspravni"
+      "Isti raspored i u običnom prikazu: Short-term, Integrated i True Peak, a RMS je manji, ispod njih"
     ],
     "en": [
-      "The vertical view now has three large numbers: Short-term, Integrated and True Peak. RMS is smaller, near the bottom",
-      "A small correlation meter in the vertical view: it turns orange below zero, when part of the sound is lost in mono",
-      "Arrows at the top right of the normal view too: one click opens the vertical view"
+      "The same order in the normal view: Short-term, Integrated and True Peak, with a smaller RMS below"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.6",
+      "novo": {
+        "sr": [
+          "Uspravni prikaz sada ima tri velika broja: Short-term, Integrated i True Peak. RMS je manji, pri dnu",
+          "Mali korelator u uspravnom prikazu: ispod nule postaje narandžast, tada se deo zvuka gubi u monu",
+          "Strelice gore desno i u običnom prikazu: jednim klikom otvaraju uspravni"
+        ],
+        "en": [
+          "The vertical view now has three large numbers: Short-term, Integrated and True Peak. RMS is smaller, near the bottom",
+          "A small correlation meter in the vertical view: it turns orange below zero, when part of the sound is lost in mono",
+          "Arrows at the top right of the normal view too: one click opens the vertical view"
+        ]
+      }
+    },
     {
       "verzija": "1.12.5",
       "novo": {
@@ -154,29 +165,12 @@
           "Three blue themes, from darker to lighter, in Settings"
         ]
       }
-    },
-    {
-      "verzija": "1.11.0",
-      "novo": {
-        "sr": [
-          "LUFS, RMS i True Peak iznad dugmeta Zaustavi (samo plugin)",
-          "Sva Podešavanja na jednom mestu, gore desno",
-          "Nov, mirniji izgled prozora i menija",
-          "Predah na 45 min i Mixdown vreme su uključeni na početku, gase se u Podešavanjima"
-        ],
-        "en": [
-          "LUFS, RMS and True Peak above the Stop button (plugin only)",
-          "All Settings in one place, at the top right",
-          "A new, calmer look for windows and menus",
-          "Break reminder (45 min) and Mixdown time start switched on, turn them off in Settings"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.6/STUDIO-TIME-1.12.6-azuriranje.tar.xz",
-    "velicina": 15519644,
-    "sha256": "019864c8c1398295f2802fd89fd60ab58c79ca316bb93f11b5f49ea5c7f376ab",
-    "potpis": "2a2900b946c8aaf3093907df7d93f53374eb7c412a76d12dc404c56000340083be4361be28880702e8c45cbafbc9d9e1beeda7de2880ebafbdc3f7d3bd447dd8"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.7/STUDIO-TIME-1.12.7-azuriranje.tar.xz",
+    "velicina": 15548768,
+    "sha256": "c2a2ba104f8ca186c898db7028279c5824d468eda59638bcd6f2509999c90540",
+    "potpis": "93bde86c07b0a0bb1a97fe07a06677f3f658f68214b2a1c7b3ecda6bb26148c5ec65591fe6d2a776b11acc25f8c9e6f7c335b74cb8a4c338f0ed0efccd4143ad"
   }
 }
