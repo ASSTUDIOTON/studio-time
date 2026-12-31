@@ -1,17 +1,32 @@
 {
-  "verzija": "1.12.5",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.5/STUDIO-TIME-1.12.5.zip",
+  "verzija": "1.12.6",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.6/STUDIO-TIME-1.12.6.zip",
   "novo": {
     "sr": [
-      "Promena veličine: prozor više ne skače dok vučeš ugao",
-      "U uspravnom prikazu ugao se hvata desno od dugmeta Zaustavi, pa radi i u Logic-u"
+      "Uspravni prikaz sada ima tri velika broja: Short-term, Integrated i True Peak. RMS je manji, pri dnu",
+      "Mali korelator u uspravnom prikazu: ispod nule postaje narandžast, tada se deo zvuka gubi u monu",
+      "Strelice gore desno i u običnom prikazu: jednim klikom otvaraju uspravni"
     ],
     "en": [
-      "Resizing: the window no longer jumps while you drag the corner",
-      "In the vertical view, drag the corner mark to the right of the Stop button, so it works in Logic too"
+      "The vertical view now has three large numbers: Short-term, Integrated and True Peak. RMS is smaller, near the bottom",
+      "A small correlation meter in the vertical view: it turns orange below zero, when part of the sound is lost in mono",
+      "Arrows at the top right of the normal view too: one click opens the vertical view"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.5",
+      "novo": {
+        "sr": [
+          "Promena veličine: prozor više ne skače dok vučeš ugao",
+          "U uspravnom prikazu ugao se hvata desno od dugmeta Zaustavi, pa radi i u Logic-u"
+        ],
+        "en": [
+          "Resizing: the window no longer jumps while you drag the corner",
+          "In the vertical view, drag the corner mark to the right of the Stop button, so it works in Logic too"
+        ]
+      }
+    },
     {
       "verzija": "1.12.4",
       "novo": {
@@ -156,23 +171,12 @@
           "Break reminder (45 min) and Mixdown time start switched on, turn them off in Settings"
         ]
       }
-    },
-    {
-      "verzija": "1.10.6",
-      "novo": {
-        "sr": [
-          "Mali program za Predah sada se zove TIME Break"
-        ],
-        "en": [
-          "The small break reminder program is now called TIME Break"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.5/STUDIO-TIME-1.12.5-azuriranje.tar.xz",
-    "velicina": 15522316,
-    "sha256": "473379f67e1c1b99fa405f55ac3868f3b0738b00fcf0364eeca27cd299130106",
-    "potpis": "816c1387d07d9577bf60f96844638cc8ad8d45a46904f7535f8c01c80124fe0ba0b6fc94d4f926a879d062287f1a40570bc9347f333f3706650af769896999ff"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.6/STUDIO-TIME-1.12.6-azuriranje.tar.xz",
+    "velicina": 15519644,
+    "sha256": "019864c8c1398295f2802fd89fd60ab58c79ca316bb93f11b5f49ea5c7f376ab",
+    "potpis": "2a2900b946c8aaf3093907df7d93f53374eb7c412a76d12dc404c56000340083be4361be28880702e8c45cbafbc9d9e1beeda7de2880ebafbdc3f7d3bd447dd8"
   }
 }
