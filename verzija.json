@@ -1,19 +1,49 @@
 {
-  "verzija": "1.12.9",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.9/STUDIO-TIME-1.12.9.zip",
+  "verzija": "1.12.12",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.12/LEKA-TIME-1.12.12.zip",
   "novo": {
     "sr": [
-      "Vreme u menu baru sada radi i iz plugina, bez otvorene aplikacije. Uključuje se u Podešavanjima plugina, tab Opšte",
-      "„Nova sesija“ i vreme sadašnje sesije u tom meniju",
-      "Kad su uključeni i plugin i aplikacija, ikona je jedna, a isti sat se ne broji dvaput"
+      "Tema Siva je mirnija: desna strana prozora je sada tamna kao i leva, pa se tekst i dugmad desno lakše čitaju"
     ],
     "en": [
-      "Time in the menu bar now works from the plugin too, without the app open. Turn it on in the plugin Settings, General tab",
-      "“New session” and the current session time in that menu",
-      "With both the plugin and the app turned on there is one icon, and the same hour is not counted twice"
+      "The Gray theme is calmer: the right side of the window is now as dark as the left, so text and buttons there are easier to read"
     ]
   },
   "ranije": [
+    {
+      "verzija": "1.12.11",
+      "novo": {
+        "sr": [
+          "Novo ime: LEKA TIME, i u DAW-u, pod proizvođačem Leka Audio. Projekti, vreme, podešavanja i registracija ostaju isti",
+          "Siva je početna tema, a i ikona programa je sada siva. Ko je već izabrao drugu temu, ostaje mu njegova",
+          "U „O pluginu“ su sajt lekaaudio.com i „Piši podršci“. Nova adresa za sve je info@lekaaudio.com",
+          "Novi korisnici kreću na engleskom, bez pitanja za jezik. Srpski se bira u Settings, Language. Tvoj jezik ostaje kakav je",
+          "Probni period od 30 dana sada pokrećeš klikom, preko interneta. Započeta proba se nastavlja, a tvoja registracija i dalje važi"
+        ],
+        "en": [
+          "New name: LEKA TIME, also in your DAW, under the manufacturer Leka Audio. Projects, time, settings and registration stay the same",
+          "Gray is the default theme, and the app icon is gray too. If you already picked another theme, it stays",
+          "About now has lekaaudio.com and “Contact support”. The new address for everything is info@lekaaudio.com",
+          "New users start in English, with no language question. Serbian is in Settings, Language. Your language stays as it is",
+          "You now start the 30-day trial with a click, over the internet. A trial in progress continues, and your registration is still valid"
+        ]
+      }
+    },
+    {
+      "verzija": "1.12.9",
+      "novo": {
+        "sr": [
+          "Vreme u menu baru sada radi i iz plugina, bez otvorene aplikacije. Uključuje se u Podešavanjima plugina, tab Opšte",
+          "„Nova sesija“ i vreme sadašnje sesije u tom meniju",
+          "Kad su uključeni i plugin i aplikacija, ikona je jedna, a isti sat se ne broji dvaput"
+        ],
+        "en": [
+          "Time in the menu bar now works from the plugin too, without the app open. Turn it on in the plugin Settings, General tab",
+          "“New session” and the current session time in that menu",
+          "With both the plugin and the app turned on there is one icon, and the same hour is not counted twice"
+        ]
+      }
+    },
     {
       "verzija": "1.12.8",
       "novo": {
@@ -147,36 +177,12 @@
           "Minor fixes"
         ]
       }
-    },
-    {
-      "verzija": "1.11.4",
-      "novo": {
-        "sr": [
-          "Nova siva ikona, u skladu sa temom Siva"
-        ],
-        "en": [
-          "A new gray icon to match the Gray theme"
-        ]
-      }
-    },
-    {
-      "verzija": "1.11.3",
-      "novo": {
-        "sr": [
-          "Nova tema Siva, sada i početna, umesto Svetle",
-          "Mikser: nov, sada i početni izgled metra dok ide zvuk (samo plugin)"
-        ],
-        "en": [
-          "A new Gray theme, now the default, replaces Light",
-          "Mixer: a new meter look during playback, now the default (plugin only)"
-        ]
-      }
     }
   ],
   "paket": {
-    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.9/STUDIO-TIME-1.12.9-azuriranje.tar.xz",
-    "velicina": 15564584,
-    "sha256": "4efa19d7fdcf2c9eec0724d363e55d55f66841f32e57ac31ae3a834a4451f53b",
-    "potpis": "35442a458d5abf8910f7283a4e59272722363407ac186217c144c751526d7ba62a7947bc823ef7eeaa1dacb79d54068dc157424a005dd0a91fd805bd86590c6d"
+    "adresa": "https://github.com/ASSTUDIOTON/studio-time/releases/download/v1.12.12/LEKA-TIME-1.12.12-azuriranje.tar.xz",
+    "velicina": 17042084,
+    "sha256": "fa784ff716de1625089fddf4f8439948e0f92b33f93fc35014186823fe0bab70",
+    "potpis": "21f6468786eaa4e0db3875a6334ab78fc9cb2b67ca81d905b49e43eb2cfb2d6de65ab313442848ae43cb7a98c98139f517709696f6971624debb2862f8b1b240"
   }
 }
